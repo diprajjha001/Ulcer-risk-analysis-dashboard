@@ -76,7 +76,8 @@ This project focuses on transforming raw healthcare data into meaningful insight
 
 ## 📷 Dashboard Preview
 
-![Dashboard Preview](your-image-link-here)
+![Uploading image.png…]()
+
 
 ---
 
@@ -114,10 +115,5 @@ If you found this project useful, feel free to connect or give feedback! 😊
 
 If you like this project, don’t forget to **star ⭐ the repository**!
 
----
-
-If you want, I can also:
-
-* Add **badges (Power BI, GitHub stats, etc.)**
 * Create a **custom banner for README**
 * Or optimize it for **recruiter visibility 🔥** 
